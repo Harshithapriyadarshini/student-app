@@ -1,0 +1,80 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  margin-top: 20px;
+}
+
+button {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  width: 300px;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+li {
+  background: #f1f1f1;
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* 🌙 DARK MODE */
+.dark {
+  background: #1a202c !important;
+  color: white !important;
+}
+
+.dark h1 {
+  color: white;
+}
+
+.dark .card {
+  background: #2d3748 !important;
+  color: white;
+}
+
+.dark input, .dark textarea {
+  background: #4a5568;
+  color: white;
+}
+
+.dark li {
+  background: #4a5568;
+}

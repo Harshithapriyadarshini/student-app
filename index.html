@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📚 My Student App</h1>
+  <button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+
+  <div class="container">
+
+    <!-- To-Do -->
+    <div class="card">
+      <h2>To-Do List</h2>
+      <input type="text" id="taskInput" placeholder="Enter task">
+      <button onclick="addTask()">Add</button>
+      <ul id="taskList"></ul>
+    </div>
+
+    <!-- Notes -->
+    <div class="card">
+      <h2>Notes</h2>
+      <textarea id="noteInput" placeholder="Write note..."></textarea>
+      <button onclick="addNote()">Save Note</button>
+      <div id="notesContainer"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
